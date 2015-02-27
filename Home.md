@@ -1,1 +1,1 @@
-Welcome to the Prequel wiki!
+[Concept](https://github.com/Vegtam/Prequel)
